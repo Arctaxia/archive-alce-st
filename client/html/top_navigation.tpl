@@ -1,7 +1,7 @@
 <nav id='top-navigation' class='buttons'><!--
     --><ul><!--
         --><button id="mobile-navigation-toggle"><!--
-            --><span class="site-name"><%- ctx.name %></span><!--
+            --><span class="site-name"><img src="/img/apple-touch-icon.png" alt="<%- ctx.name %> Logo" title="<%- ctx.name %>" width="25" height="25"></span><!--
             --><span class="toggle-icon"><i class="fa fa-bars"></i></span><!--
         --></button><!--
         --><% for (let item of ctx.items) { %><!--
